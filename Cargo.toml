@@ -1,0 +1,8 @@
+[package]
+name = "kyopro-lib"
+version = "0.1.0"
+edition = "2021"
+license = "CC0-1.0"
+description = "AtCoder 向けの Rust の競技プログラミングのライブラリ"
+
+[dependencies]
