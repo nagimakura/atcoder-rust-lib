@@ -1,4 +1,4 @@
-# kyopro-lib
+# atcoder-rust-lib
 
 **AtCoder で使う、Rust の競技プログラミングのライブラリ。**提出へ写して使う。
 
@@ -10,20 +10,20 @@
 - **提出の先頭に、このリポジトリのURLを1行書く**
 
 ```rust
-// ライブラリ: https://github.com/nagimakura/kyopro-lib
+// ライブラリ: https://github.com/nagimakura/atcoder-rust-lib
 
 fn main() {
     // 解答
 }
 
-mod kyopro_lib {
+mod atcoder_rust_lib {
     pub mod math {
         // src/math.rs から使う関数だけを写す
     }
 }
 ```
 
-呼ぶ側は `use kyopro_lib::math::...` のように書く。
+呼ぶ側は `use atcoder_rust_lib::math::...` のように書く。
 
 ## 中身
 
